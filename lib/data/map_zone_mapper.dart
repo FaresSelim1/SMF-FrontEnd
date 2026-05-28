@@ -128,6 +128,68 @@ class MapZoneMapper {
       );
     }
 
+    // حقن حدود نقط Zone B جوه الـ Slot
+    if (zone.name == 'Zone B') {
+      const minX = 0.650;
+      const maxX = 0.783;
+      const minY = 0.147;
+      const maxY = 0.380;
+
+      final footprint = Rect.fromLTRB(minX, minY, maxX, maxY);
+      
+      final workerField = Rect.fromLTWH(
+        footprint.left + footprint.width * 0.15,
+        footprint.top + footprint.height * 0.15,
+        footprint.width * 0.7,
+        footprint.height * 0.7,
+      );
+
+      const labelAnchor = Offset(0.710, 0.230);
+
+      return ZoneLayoutSlot(
+        key: base.key,
+        visualType: base.visualType,
+        footprint: footprint,
+        workerField: workerField,
+        labelAnchor: labelAnchor,
+        labelOnLeft: false,
+        elevation: base.elevation,
+        defaultType: base.defaultType,
+        defaultArea: base.defaultArea,
+      );
+    }
+
+    // حقن حدود نقط Zone C جوه الـ Slot
+    if (zone.name == 'Zone C') {
+      const minX = 0.556;
+      const maxX = 0.694;
+      const minY = 0.190;
+      const maxY = 0.422;
+
+      final footprint = Rect.fromLTRB(minX, minY, maxX, maxY);
+      
+      final workerField = Rect.fromLTWH(
+        footprint.left + footprint.width * 0.15,
+        footprint.top + footprint.height * 0.15,
+        footprint.width * 0.7,
+        footprint.height * 0.7,
+      );
+
+      const labelAnchor = Offset(0.617, 0.284);
+
+      return ZoneLayoutSlot(
+        key: base.key,
+        visualType: base.visualType,
+        footprint: footprint,
+        workerField: workerField,
+        labelAnchor: labelAnchor,
+        labelOnLeft: false,
+        elevation: base.elevation,
+        defaultType: base.defaultType,
+        defaultArea: base.defaultArea,
+      );
+    }
+
     if (zone.positionX == null && zone.positionY == null) {
       return base;
     }

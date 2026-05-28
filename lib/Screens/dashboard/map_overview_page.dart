@@ -1388,22 +1388,27 @@ const _zonePoints = [
   ],
   // Zone C (Yellow) - High-precision multi-point boundary
   [
-    Offset(0.575, 0.19),
-    Offset(0.64, 0.16),
-    Offset(0.61, 0.27),
-    Offset(0.63, 0.28),
-    Offset(0.645, 0.355),
-    Offset(0.68, 0.38),
-    Offset(0.61, 0.42),
-    Offset(0.58, 0.32),
-    Offset(0.55, 0.22),
+    Offset(0.647, 0.190),
+    Offset(0.670, 0.295),
+    Offset(0.686, 0.288),
+    Offset(0.686, 0.288),
+    Offset(0.694, 0.331),
+    Offset(0.657, 0.354),
+    Offset(0.658, 0.363),
+    Offset(0.631, 0.377),
+    Offset(0.636, 0.391),
+    Offset(0.631, 0.417),
+    Offset(0.618, 0.422),
+    Offset(0.605, 0.344),
+    Offset(0.575, 0.360),
+    Offset(0.556, 0.239),
   ],
 ];
 
 const _zoneCenters = [
   Offset(0.81, 0.16), // Zone A
-  Offset(0.71, 0.26), // Zone B
-  Offset(0.60, 0.30), // Zone C
+  Offset(0.710, 0.230), // Zone B
+  Offset(0.617, 0.284), // Zone C
 ];
 
 class _ReferenceWorkerMarker extends StatelessWidget {
